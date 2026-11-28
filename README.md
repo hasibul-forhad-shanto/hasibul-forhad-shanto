@@ -2,10 +2,10 @@
 
 **Frontend Developer | HTML, CSS, JavaScript**
 
-Portfolio: https://shantokhan500.github.io/hasibul-forhad-shanto/ — Hasibul Forhad Shanto
+Portfolio: https://hasibul-forhad-shanto.github.io/ — Hasibul Forhad Shanto
 
 ## Links
 
-- Portfolio: https://shantokhan500.github.io/hasibul-forhad-shanto/
+- Portfolio: https://hasibul-forhad-shanto.github.io/
 - GitHub Projects: https://github.com/shantokhan500?tab=repositories
 - LinkedIn: https://www.linkedin.com/in/hasibul-forhad-shanto-9b61a8224/
